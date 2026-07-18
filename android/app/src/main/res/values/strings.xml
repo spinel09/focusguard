@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusGuard</string>
+    <string name="accessibility_service_description">Bloque uniquement les applications et domaines choisis dans FocusGuard. L’accès au contenu des fenêtres sert à détecter le domaine affiché dans la barre d’adresse du navigateur.</string>
+</resources>
